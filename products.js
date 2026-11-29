@@ -207,7 +207,7 @@ const products = [
                 material: "Ouro",
                 price: 45.90,
                 image: "braceletestelaouro.jpg",
-                stock: true
+                stock: false
             },
             {
                 material: "Prata",
@@ -235,7 +235,7 @@ const products = [
                 material: "Prata",
                 price: 49.90,
                 image: "braceleteduetoprata.jpg",
-                stock: true
+                stock: false
             }
         ]
     },
@@ -708,7 +708,7 @@ const products = [
                 material: "Prata",
                 price: 54.90,
                 image: "pontodeluz.png",
-                stock: true
+                stock: false
             }
         ]
     },
