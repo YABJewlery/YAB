@@ -332,17 +332,17 @@ const products = [
         id: 26,
         name: "Brinco Trio Aurora",
         category: "Brincos",
-        badge: "19% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
-                price: 44.90,
+                price: 55.90,
                 image: "auroraouro.jpg",
-                stock: true
+                stock: false
             },
             {
                 material: "Prata",
-                price: 33.90,
+                price: 36.90,
                 image: "auroraprata.jpg",
                 stock: true
             }
