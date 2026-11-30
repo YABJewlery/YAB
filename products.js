@@ -372,17 +372,17 @@ const products = [
         id: 28,
         name: "Colar Y Cora",
         category: "Colares",
-        badge: "19% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
-                price: 57.90,
+                price: 71.90,
                 image: "coraouro.jpg",
                 stock: true
             },
             {
                 material: "Prata",
-                price: 50.90,
+                price: 63.90,
                 image: "coraprata.jpg",
                 stock: true
             }
@@ -393,11 +393,11 @@ const products = [
         id: 23,
         name: "Colar Duplo Kairos",
         category: "Colares",
-        badge: "20% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
-                price: 59.90,
+                price: 74.90,
                 image: "colarkariosouro.png",
                 stock: true
             },
@@ -413,17 +413,17 @@ const products = [
         id: 24,
         name: "Brinco Kairos",
         category: "Brincos",
-        badge: "20% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
-                price: 37.90,
+                price: 46.90,
                 image: "kairosouro.png",
                 stock: true
             },
             {
                 material: "Prata",
-                price: 35.90,
+                price: 44.90,
                 image: "kairosprata.png",
                 stock: true
             }
@@ -453,11 +453,11 @@ const products = [
         id: 2,
         name: "Anel Falange",
         category: "Anéis",
-        badge: "20% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
-                price: 39.90,
+                price: 49.90,
                 image: "anelfalanger.png",
                 stock: true
             },
@@ -534,7 +534,7 @@ const products = [
         id: 7,
         name: "Anel Meia Lua",
         category: "Anéis",
-        badge: "26% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
@@ -544,7 +544,7 @@ const products = [
             },
             {
                 material: "Prata",
-                price: 34.90,
+                price: 53.90,
                 image: "anelmeia.png",
                 stock: true
             }
@@ -614,7 +614,7 @@ const products = [
         id: 11,
         name: "Brinco Gota Riscado",
         category: "Brincos",
-        badge: "21% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
@@ -624,7 +624,7 @@ const products = [
             },
             {
                 material: "Prata",
-                price: 30.90,
+                price: 38.90,
                 image: "brincogotariscado.png",
                 stock: true
             }
@@ -635,7 +635,7 @@ const products = [
         id: 12,
         name: "Brinco Retangulo",
         category: "Brincos",
-        badge: "22% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
@@ -656,17 +656,17 @@ const products = [
         id: 15,
         name: "Brinco Argola Torcido P",
         category: "Brincos",
-        badge: "19% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
-                price: 34.90,
+                price: 42.90,
                 image: "argolapequena.jpg.jpeg",
                 stock: true
             },
             {
                 material: "Prata",
-                price: 29.90,
+                price: 36.90,
                 image: "argolapequenaP.jpg.jpeg",
                 stock: true
             }
@@ -716,17 +716,17 @@ const products = [
         id: 19,
         name: "Pulseira Coração",
         category: "Pulseiras",
-        badge: "16% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
-                price: 40.90,
+                price: 48.90,
                 image: "coracaoverde.png",
                 stock: true
             },
             {
                 material: "Prata",
-                price: 34.90,
+                price: 41.90,
                 image: "coracaoverde1.png",
                 stock: true
             }
@@ -736,7 +736,7 @@ const products = [
         id: 20,
         name: "Pulseira de Mão",
         category: "Pulseiras",
-        badge: "22% OFF",
+        badge: "",
         variants: [
             {
                 material: "Ouro",
@@ -746,7 +746,7 @@ const products = [
             },
             {
                 material: "Prata",
-                price: 31.90,
+                price: 40.90,
                 image: "pulseirarisquinhoam.png",
                 stock: true
             }
@@ -803,11 +803,11 @@ const products = [
         id: 45,
         name: "Corrente Retângulo Vazado",
         category: "Hades",
-        badge: "17% OFF",
+        badge: "",
         variants: [
             {
                 material: "Prata",
-                price: 59.90,
+                price: 71.90,
                 image: "retangulomasc.jpg",
                 stock: true
             },
