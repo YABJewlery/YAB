@@ -540,13 +540,13 @@ const products = [
                 material: "Ouro",
                 price: 39.90,
                 image: "anelmeial.png",
-                stock: true
+                stock: false
             },
             {
                 material: "Prata",
                 price: 53.90,
                 image: "anelmeia.png",
-                stock: true
+                stock: false
             }
         ]
     },
@@ -851,7 +851,7 @@ const products = [
                 material: "Prata",
                 price: 53.90,
                 image: "pulsmasculinogrumet.jpg",
-                stock: true
+                stock: false
             },
             {
                 material: "Ouro",
