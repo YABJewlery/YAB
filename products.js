@@ -600,7 +600,7 @@ const products = [
                 material: "Ouro",
                 price: 34.90,
                 image: "gotinhabay.jpeg",
-                stock: true
+                stock: false
             },
             {
                 material: "Prata",
