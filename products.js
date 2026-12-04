@@ -213,7 +213,7 @@ const products = [
                 material: "Prata",
                 price: 41.90,
                 image: "braceletestelaprata.jpg",
-                stock: true
+                stock: false
             }
         ]
     },
