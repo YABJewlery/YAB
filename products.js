@@ -449,26 +449,7 @@ const products = [
             }
         ]
     },
-    {
-        id: 2,
-        name: "Anel Falange",
-        category: "Anéis",
-        badge: "",
-        variants: [
-            {
-                material: "Ouro",
-                price: 49.90,
-                image: "anelfalanger.png",
-                stock: true
-            },
-            {
-                material: "Prata",
-                price: 0.00,
-                image: "anelfalange.png",
-                stock: false
-            }
-        ]
-    },
+   
     {
         id: 3,
         name: "Anel Canelado",
