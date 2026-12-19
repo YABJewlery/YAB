@@ -17,7 +17,7 @@ const products = [
                 material: "Prata",
                 price: 49.90,
                 image: "anelorbitaprata.jpg",
-                stock: true
+                stock: false
             }
         ]
     },
@@ -163,7 +163,7 @@ const products = [
                 material: "Ouro",
                 price: 44.90,
                 image: "brinconixouro.jpg",
-                stock: true
+                stock: false
             },
             {
                 material: "Prata",
@@ -506,7 +506,7 @@ const products = [
                 material: "Prata",
                 price: 48.90,
                 image: "quadrado.png",
-                stock: true
+                stock: false
             }
         ]
     },
