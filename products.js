@@ -295,7 +295,7 @@ const products = [
                 material: "Ouro",
                 price: 49.90,
                 image: "chokerdioneouro.jpg",
-                stock: true
+                stock: false
             },
             {
                 material: "Prata",
